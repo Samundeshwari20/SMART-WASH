@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>SMART-WASH</h1>
+  <h1>SPINORA</h1>
   <p><samp>laundry bookings · order tracking · fabric care</samp></p>
   <p>A laundry management system in development for customers and laundry shop staff.</p>
 </div>
